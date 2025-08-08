@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A sample semantic HTML5 webpage demonstrating clear headings, accessibility, and SEO-friendly metadata." />
+  <meta name="author" content="Your Name" />
+  <meta name="keywords" content="HTML5, semantic, accessibility, SEO, web development" />
+  <title>Semantic HTML5 Example Page</title>
+</head>
+<body>
+  <header role="banner">
+    <h1>Semantic HTML5 Example Page</h1>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#main-content">Main Content</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" role="main">
+    <section id="introduction" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Introduction</h2>
+      <p>Welcome to this example page that demonstrates the use of semantic HTML5 elements, proper heading structure, accessibility best practices, and SEO-friendly design.</p>
+    </section>
+
+    <article aria-labelledby="article-heading">
+      <h2 id="article-heading">Understanding Semantic HTML</h2>
+      <p>Semantic HTML uses elements that clearly describe their meaning in a human- and machine-readable way. This improves accessibility and SEO.</p>
+      <h3>Benefits of Semantic HTML</h3>
+      <ul>
+        <li>Improves accessibility for screen readers and other assistive technologies</li>
+        <li>Enhances search engine optimization (SEO)</li>
+        <li>Makes your code easier to read and maintain</li>
+      </ul>
+    </article>
+  </main>
+
+  <aside aria-label="Related information">
+    <h2>Additional Resources</h2>
+    <p>Learn more about semantic HTML and accessibility at the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element" rel="noopener noreferrer" target="_blank">MDN Web Docs</a>.</p>
+  </aside>
+
+  <footer role="contentinfo">
+    <p>© 2025 Your Name. All rights reserved.</p>
+  </footer>
+</body>
+</html>
